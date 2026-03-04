@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>JDBCCrud2</name>
+=======
+	<name>hibernate-create</name>
+>>>>>>> 854ee5ba02144aa04bc1d69d6f3691d7ca8467b2
 	<comment></comment>
 	<projects>
 	</projects>
